@@ -9,7 +9,7 @@ It was developed as a semester project for the Data Mining and Machine Learning 
 - Dataset: Framingham Heart Study
 - Number of records: 4,240
 - Number of features: 15
-- Target variable: TenYearCHD
+- Target variable: `TenYearCHD`
 - Problem type: Binary Classification
 
 ## Machine Learning Models
